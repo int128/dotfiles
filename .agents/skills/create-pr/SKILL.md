@@ -10,22 +10,22 @@ Here is the body template:
 
 ```markdown
 ## Issue
-(optional section)
+Optional.
 
 - https://github.com/owner/repo/issues/number
 
-## Why
+## Problem
 Describe the intention why this change is needed.
 
-## How
+## Solution
 Describe the summary of change in short.
 Do not write the details of the diff, because a reviewer should understand it from the diff.
 
 ## Impact
-(optional section)
+Optional.
 If the change will affect some impact, describe the impact.
 
-## When
-(optional section)
+## Ready
+Optional.
 If the change will be merged when some condition meets, describe the condition.
 ```
